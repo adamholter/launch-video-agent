@@ -1,0 +1,49 @@
+{
+  "name": "launch-video-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx server/index.ts",
+    "start": "NODE_ENV=production tsx server/index.ts",
+    "build": "vite build",
+    "validate": "tsc --noEmit && vite build",
+    "render:sample": "tsx server/sample-render.ts"
+  },
+  "keywords": [
+    "remotion",
+    "video",
+    "launch",
+    "product-marketing",
+    "openrouter"
+  ],
+  "author": "",
+  "license": "MIT",
+  "description": "Turn a launch brief and a few screenshots into a polished Remotion-based product video.",
+  "dependencies": {
+    "@remotion/bundler": "^4.0.462",
+    "@remotion/cli": "^4.0.462",
+    "@remotion/player": "^4.0.462",
+    "@remotion/renderer": "^4.0.462",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "lucide-react": "^1.16.0",
+    "multer": "^2.1.1",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "remotion": "^4.0.462",
+    "uuid": "^14.0.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/multer": "^2.1.0",
+    "@types/node": "^25.9.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.2",
+    "tsx": "^4.22.1",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.13"
+  }
+}
