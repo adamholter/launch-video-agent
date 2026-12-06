@@ -115,6 +115,6 @@ if (process.env.NODE_ENV === 'production') {
 }
 
 const port = Number(process.env.PORT ?? 5178);
-app.listen(port, () => {
+app.listen(port, process.env.HOST ?? '127.0.0.1', () => {
   console.log(`Product Launch Video Agent running at http://localhost:${port}`);
 });
